@@ -1,0 +1,78 @@
+# Eternals Workshop
+
+> Eternals Workshop is a freelance development and digital services studio. It builds Shopify POS tools, Chrome extensions, AI agents and automations, AI product video ads, Roblox games and 3D renders for clients worldwide.
+
+Website: https://eternalsworkshop.vercel.app/
+Contact: the contact section at https://eternalsworkshop.vercel.app/#contact or WhatsApp at https://wa.me/2349034004791
+
+Brand guide (logo, colours, typography, voice): https://eternalsworkshop.vercel.app/brand.html
+
+## Services
+
+- **Shopify POS and store development**: Custom Shopify POS UI extensions, smart-grid tiles, Liquid theme work and store migrations.
+- **Chrome extension development**: Manifest V3 extensions for Chrome, Edge and Brave: scrapers, page monitors, job alerts and Gmail add-ons.
+- **AI agents and automation**: AI agents, scheduled cloud routines and workflow automation with n8n, Zapier, Python and Cloudflare Workers.
+- **AI product video ads**: Cinematic AI product video ads for Facebook and social platforms in 10, 30 or 60 second cuts.
+- **Roblox game development**: Roblox combat animation, VFX, scripting for R6 and R15 rigs, and maps built in Roblox Studio.
+- **3D rendering and floor plans**: 3D house modeling, 2D and 3D floor plans, interior views and realistic exterior renders.
+
+## Projects
+
+- **ProClubs POS Tiles**: Four custom Shopify POS smart-grid tiles for a golf retailer.
+- **Job Radar**: Chrome extension that scores jobs from five remote job boards and alerts on matches.
+- **Upwork Proposal Scout**: Cloud AI agent that finds, scores and drafts proposals for new Upwork jobs every hour.
+- **Mail Read Tracker**: Gmail read-receipt extension backed by a self-hosted Cloudflare Worker.
+- **Fiverr Gig Scraper**: Chrome extension that exports Fiverr gigs, tags and reviews to CSV and JSON.
+- **Fiverr Rank Finder**: Chrome extension that finds which search page and position a Fiverr gig ranks at.
+- **Auto Refresh Pro**: Chrome extension for tab auto-refresh and page-change monitoring.
+- **Pulseboard Launch Film**: 30-second SaaS launch film built in code with Remotion.
+- **J.A.R.V.I.S.**: Voice assistant for Windows powered by Google Gemini.
+- **Cinematic AI Product Ads**: Cinematic AI product commercials for Facebook and social ads.
+- **Roblox Combat & VFX**: Combat ability animations with VFX and scripting for R6 and R15 rigs.
+- **Roblox Maps & Environments**: Adventure maps, tycoon cities and obby courses built in Roblox Studio.
+- **Product Shot Library**: Five 10-second AI product shots: perfume, skincare and earbuds.
+- **Roblox Studio Builds**: Low-poly towns, props and scenes assembled in Roblox Studio.
+- **3D House Modeling**: A modern house taken from white model to realistic exterior render.
+- **Floor Plans to 3D Homes**: A 2D floor plan turned into a 3D plan, interiors and exterior render.
+
+## Videos
+
+- [Cinematic AI product video ads showreel](https://eternalsworkshop.vercel.app/assets/video/ads-reel.mp4): Showreel of cinematic AI product video ads for Facebook and social platforms.
+- [Roblox combat animation with VFX](https://eternalsworkshop.vercel.app/assets/video/roblox-combat.mp4): Roblox combat ability animation with sword trails and impact effects for R6 and R15 rigs.
+- [Roblox map and game environment](https://eternalsworkshop.vercel.app/assets/video/roblox-map.mp4): Fly-through of a Roblox game environment built in Roblox Studio.
+- [3D house model to realistic render](https://eternalsworkshop.vercel.app/assets/video/house-3d.mp4): A modern two-storey house shown as a white 3D model, a cutaway floor plan and a realistic exterior render.
+- [2D floor plan to 3D home render](https://eternalsworkshop.vercel.app/assets/video/floor-plan.mp4): A 2D floor plan turned into a furnished 3D floor plan, interior views and an exterior render.
+
+## Frequently asked questions
+
+### What does Eternals Workshop do?
+
+Eternals Workshop is a freelance development and digital services studio. It builds Shopify POS extensions and store features, Chrome extensions, AI agents and automations, AI product video ads, Roblox games and maps, and 3D house renders and floor plans.
+
+### Can you build custom tiles and extensions for Shopify POS?
+
+Yes. The ProClubs project is a set of four custom Shopify POS smart-grid tiles for a golf retailer: trade-in credit, line-item repricing, shipping as a custom sale, and a tax-exempt cashier flow, built with Shopify POS UI Extensions.
+
+### What kinds of Chrome extensions do you build?
+
+Scrapers, page monitors, job-alert tools and Gmail add-ons for Chrome, Edge and Brave, built on Manifest V3. Examples on this page are Job Radar, Mail Read Tracker, Fiverr Gig Scraper, Fiverr Rank Finder and Auto Refresh Pro.
+
+### Do you make AI video ads for products?
+
+Yes. Eternals Workshop makes cinematic AI product video ads for Facebook and other social platforms, in 10, 30 or 60 second cuts. The showreel and five sample product shots are in the projects section.
+
+### What Roblox work do you offer?
+
+Combat ability animations with VFX and scripting for R6 and R15 rigs, plus maps and game environments built in Roblox Studio, including adventure maps, tycoon cities and obby courses.
+
+### Can you turn a 2D floor plan into a 3D render?
+
+Yes. A 2D floor plan can be turned into a furnished 3D floor plan, interior views and a realistic exterior render. House models can also be delivered as SketchUp or GLB files.
+
+### Can you set up AI agents and automations?
+
+Yes. Examples are a cloud AI agent that scans and scores new Upwork jobs every hour and drafts proposals for review, and a voice assistant for Windows. Automations are built with AI agents, n8n, Zapier, Python and Cloudflare Workers.
+
+### How do I start a project with Eternals Workshop?
+
+Use the contact section at the bottom of this page. Pick a service, describe what you need, and your message is sent over WhatsApp. Eternals Workshop works with clients worldwide.

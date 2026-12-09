@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://eternalsworkshop.vercel.app/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://eternalsworkshop.vercel.app/og.jpg</image:loc></image:image>
+    <image:image><image:loc>https://eternalsworkshop.vercel.app/assets/logo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://eternalsworkshop.vercel.app/assets/job-radar.jpg</image:loc></image:image>
+    <image:image><image:loc>https://eternalsworkshop.vercel.app/assets/mail-tracker.jpg</image:loc></image:image>
+    <image:image><image:loc>https://eternalsworkshop.vercel.app/assets/gig-scraper.jpg</image:loc></image:image>
+    <image:image><image:loc>https://eternalsworkshop.vercel.app/assets/rank-finder.jpg</image:loc></image:image>
+    <image:image><image:loc>https://eternalsworkshop.vercel.app/assets/auto-refresh.jpg</image:loc></image:image>
+    <image:image><image:loc>https://eternalsworkshop.vercel.app/assets/pulseboard.png</image:loc></image:image>
+    <image:image><image:loc>https://eternalsworkshop.vercel.app/assets/roblox-studio.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://eternalsworkshop.vercel.app/assets/poster-ads-reel.jpg</video:thumbnail_loc>
+      <video:title>Cinematic AI product video ads showreel</video:title>
+      <video:description>Showreel of cinematic AI product video ads for Facebook and social platforms.</video:description>
+      <video:content_loc>https://eternalsworkshop.vercel.app/assets/video/ads-reel.mp4</video:content_loc>
+      <video:duration>38</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://eternalsworkshop.vercel.app/assets/poster-roblox-combat.jpg</video:thumbnail_loc>
+      <video:title>Roblox combat animation with VFX</video:title>
+      <video:description>Roblox combat ability animation with sword trails and impact effects for R6 and R15 rigs.</video:description>
+      <video:content_loc>https://eternalsworkshop.vercel.app/assets/video/roblox-combat.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://eternalsworkshop.vercel.app/assets/poster-roblox-map.jpg</video:thumbnail_loc>
+      <video:title>Roblox map and game environment</video:title>
+      <video:description>Fly-through of a Roblox game environment built in Roblox Studio.</video:description>
+      <video:content_loc>https://eternalsworkshop.vercel.app/assets/video/roblox-map.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://eternalsworkshop.vercel.app/assets/poster-house-3d.jpg</video:thumbnail_loc>
+      <video:title>3D house model to realistic render</video:title>
+      <video:description>A modern two-storey house shown as a white 3D model, a cutaway floor plan and a realistic exterior render.</video:description>
+      <video:content_loc>https://eternalsworkshop.vercel.app/assets/video/house-3d.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://eternalsworkshop.vercel.app/assets/poster-floor-plan.jpg</video:thumbnail_loc>
+      <video:title>2D floor plan to 3D home render</video:title>
+      <video:description>A 2D floor plan turned into a furnished 3D floor plan, interior views and an exterior render.</video:description>
+      <video:content_loc>https://eternalsworkshop.vercel.app/assets/video/floor-plan.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eternalsworkshop.vercel.app/brand.html</loc>
+    <lastmod>2026-11-14</lastmod>
+  </url>
+</urlset>
