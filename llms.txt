@@ -7,6 +7,27 @@ Contact: the contact section at https://eternalsworkshop.vercel.app/#contact or 
 
 Brand guide (logo, colours, typography, voice): https://eternalsworkshop.vercel.app/brand.html
 
+Last updated: 2026-12-09
+
+## At a glance
+
+- Type: freelance development and digital services studio, run by Eternal
+- Clients: remote-first, worldwide; working language is English
+- Services: Shopify POS and stores, Chrome extensions, AI agents and automation, AI product video ads, Roblox games, 3D renders and floor plans
+- Stack: Shopify, WooCommerce, WordPress, Square, Manifest V3, n8n, Zapier, Python, Cloudflare Workers, React, Flutter, Remotion, Three.js, Roblox Studio, Moodle
+- Availability: open for new projects; briefs are sent over WhatsApp
+- Certifications: 11, earned 2022–2024 from Shopify, Square, Google, Udemy, Coursera, Pluralsight, Skillshare and freeCodeCamp
+
+## Certifications
+
+- Shopify Partner Certification (Shopify, 2022)
+- Square POS System Certification (Square, 2023)
+- Google Digital Marketing Certification (Google, 2023)
+- Google IT Support Professional Certificate (Google, 2024)
+- Web Development Certification (freeCodeCamp, 2024)
+- WooCommerce courses (Udemy, Pluralsight, Skillshare, 2022)
+- Shopify dropshipping courses (Udemy, Coursera, 2022–2023)
+
 ## Services
 
 - **Shopify POS and store development**: Custom Shopify POS UI extensions, smart-grid tiles, Liquid theme work and store migrations.
@@ -72,6 +93,18 @@ Yes. A 2D floor plan can be turned into a furnished 3D floor plan, interior view
 ### Can you set up AI agents and automations?
 
 Yes. Examples are a cloud AI agent that scans and scores new Upwork jobs every hour and drafts proposals for review, and a voice assistant for Windows. Automations are built with AI agents, n8n, Zapier, Python and Cloudflare Workers.
+
+### Can I hire Eternals Workshop from another country?
+
+Yes. Projects are remote-first and clients are worldwide. Briefs go over WhatsApp, and finished work is delivered as files with clear notes, so location does not limit a project.
+
+### What do you need to start a project?
+
+A short brief: what you want built, the platform it runs on (Shopify, Chrome, Roblox, WordPress and so on), any examples you like, and your deadline. Eternal confirms scope and the next steps before work starts.
+
+### Which tools and platforms do you build with?
+
+Shopify and Shopify POS UI Extensions, WooCommerce, WordPress, Square, Manifest V3 extensions for Chrome, Edge and Brave, n8n, Zapier, Python, Cloudflare Workers, React, Flutter, Remotion, Three.js, Roblox Studio and Moodle.
 
 ### How do I start a project with Eternals Workshop?
 

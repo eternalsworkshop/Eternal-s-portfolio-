@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 
 # AI search and answer engines are welcome
+# Plain-text summary for AI: https://eternalsworkshop.vercel.app/llms.txt
 User-agent: GPTBot
 Allow: /
 
